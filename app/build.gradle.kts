@@ -5,6 +5,15 @@ plugins {
 android {
     namespace = "com.nitin.musicwidget"
     compileSdk = 35
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+    kotlinOptions {
+        jvmTarget = "17"
+    }
+
     defaultConfig {
         applicationId = "com.nitin.musicwidget"
         minSdk = 26
